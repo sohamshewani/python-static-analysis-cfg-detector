@@ -1,0 +1,12 @@
+```toml
+[build-system]
+python_requires = ">=3.8"
+requires = [
+    'setuptools',
+    'wheel',
+]
+
+[tool.black]
+linewidth = 88
+skip-string-normalization = true
+```

@@ -1,0 +1,8 @@
+import unittest
+from src.config import Config
+class TestConfigAnalysis(unittest.TestCase):
+    def test_read_config(self):
+        config = Config()
+        self.assertIsNotNone(config.data)
+if __name__ == '__main__':
+    unittest.main()

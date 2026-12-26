@@ -1,0 +1,11 @@
+# src/main.py
+import sys
+from src.analyzer import analyze_cfg
+if __name__ == '__main__':
+    if len(sys.argv) < 2:
+        print('Usage: python main.py <file_path>')
+    else:
+        filepath = sys.argv[1]
+        results = analyze_cfg(filepath)
+        for result in results:
+            print(result)
